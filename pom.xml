@@ -178,11 +178,9 @@
                     <version>3.3.1</version>
                     <configuration>
                         <configLocation>checkstyle2023.xml</configLocation>
-                        <encoding>UTF-8</encoding>
                         <consoleOutput>true</consoleOutput>
                         <failsOnError>false</failsOnError>
                         <linkXRef>false</linkXRef>
-                        <aggregate>true</aggregate>
                     </configuration>
                     <executions>
                         <execution>
@@ -314,7 +312,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-clean-plugin</artifactId>
-                <version>3.1.0</version>
+                <version>3.2.0</version>
             </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -325,7 +323,7 @@
             <plugin>
                 <groupId>org.jooq</groupId>
                 <artifactId>jooq-codegen-maven</artifactId>
-                <version>3.21.9</version>
+                <version>3.21.10</version>
             </plugin>
 
         </plugins>
